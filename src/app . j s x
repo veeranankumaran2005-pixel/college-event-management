@@ -6,97 +6,23 @@ function App() {
       minHeight: "100vh",
       background: "#0b1120",
       color: "white",
-      fontFamily: "Arial, sans-serif"
+      fontFamily: "Arial",
+      textAlign: "center",
+      padding: "30px"
     }}>
-      <nav style={{
-        padding: "22px 7%",
-        display: "flex",
-        justifyContent: "space-between",
-        alignItems: "center",
-        background: "#111827"
+      <h1>🎓 College Event Management</h1>
+      <p>Welcome to Our College Events Platform!</p>
+      <h2>Discover Events. Register. Participate.</h2>
+      <button style={{
+        padding: "12px 25px",
+        background: "#6366f1",
+        color: "white",
+        border: "none",
+        borderRadius: "8px",
+        cursor: "pointer"
       }}>
-        <h2>🎓 College Events</h2>
-        <div>
-          <a href="#home" style={{color:"white",marginRight:20}}>Home</a>
-          <a href="#events" style={{color:"white",marginRight:20}}>Events</a>
-          <a href="#about" style={{color:"white"}}>About</a>
-        </div>
-      </nav>
-
-      <section id="home" style={{
-        textAlign:"center",
-        padding:"100px 20px",
-        background:"linear-gradient(135deg,#172554,#312e81)"
-      }}>
-        <h1 style={{fontSize:"clamp(32px,6vw,60px)"}}>
-          Discover. Participate. Celebrate.
-        </h1>
-        <p style={{fontSize:18,color:"#cbd5e1"}}>
-          Your Gateway to Amazing College Events
-        </p>
-        <a href="#events">
-          <button style={{
-            padding:"14px 30px",
-            background:"#6366f1",
-            color:"white",
-            border:0,
-            borderRadius:10,
-            fontSize:16,
-            cursor:"pointer"
-          }}>
-            Explore Events
-          </button>
-        </a>
-      </section>
-
-      <section id="events" style={{padding:"55px 7%"}}>
-        <h1 style={{textAlign:"center"}}>Upcoming Events</h1>
-        <p style={{textAlign:"center",color:"#94a3b8"}}>
-          Explore events and register to participate.
-        </p>
-
-        <div style={{
-          display:"grid",
-          gridTemplateColumns:"repeat(auto-fit,minmax(250px,1fr))",
-          gap:22,
-          marginTop:35
-        }}>
-          {[
-            ["💻","Technical Symposium","Coding, Technology & Innovation"],
-            ["🎨","Creative Fest","Art, Design & Creativity"],
-            ["🎤","Cultural Festival","Music, Dance & Entertainment"]
-          ].map((event,index)=>(
-            <div key={index} style={{
-              background:"#1e293b",
-              padding:25,
-              borderRadius:15,
-              border:"1px solid #334155"
-            }}>
-              <h1>{event[0]}</h1>
-              <h2>{event[1]}</h2>
-              <p style={{color:"#cbd5e1"}}>{event[2]}</p>
-              <button style={{
-                background:"#6366f1",
-                color:"white",
-                padding:"12px 20px",
-                border:0,
-                borderRadius:8
-              }}>
-                Coming Soon
-              </button>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <footer style={{
-        textAlign:"center",
-        padding:25,
-        background:"#111827",
-        color:"#94a3b8"
-      }}>
-        © 2026 College Event Management
-      </footer>
+        Explore Events
+      </button>
     </div>
   );
 }
